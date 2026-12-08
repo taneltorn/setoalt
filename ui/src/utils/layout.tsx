@@ -1,3 +1,5 @@
+import {LayoutParams} from "../model/LayoutParams.ts";
+
 export const LayoutParamsLg = {
     name: "lg",
 
@@ -88,7 +90,7 @@ export const LayoutParamsMd = {
     EMBEDDING_ROW: 150,
 }
 
-export const LayoutParamsSm = {
+export const LayoutParamsSm: LayoutParams = {
     name: "sm",
 
     CONTAINER_MIN_WIDTH: 500,
@@ -130,5 +132,5 @@ export const LayoutParamsSm = {
     LYRICS_TEXT_GAP: 200,
 
     EMBEDDING_BASE: 310,
-    EMBEDDING_ROW: 150,
+    EMBEDDING_ROW: 150
 }

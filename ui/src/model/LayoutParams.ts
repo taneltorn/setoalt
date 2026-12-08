@@ -37,7 +37,6 @@ export interface LayoutParams {
     LYRICS_DECREASED_FONT_SIZE: number;
     LYRICS_FONT_WEIGHT: number;
     LYRICS_DECREASE_FONT_FROM: number;
-    LYRICS_TEXT_HEIGHT: number;
     LYRICS_TEXT_GAP: number;
 
     EMBEDDING_BASE: number;
